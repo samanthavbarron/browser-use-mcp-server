@@ -1,3 +1,8 @@
+<!-- moved-to-tangled -->
+> [!IMPORTANT]
+> **This fork is archived and no longer maintained. Please use the original project, [kontext-security/browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server).**
+> My other code now lives at [tangled.org/samantha.wiki](https://tangled.org/samantha.wiki).
+
 # ➡️ browser-use mcp server
 
 [browser-use](https://github.com/browser-use/browser-use) MCP Server with SSE
